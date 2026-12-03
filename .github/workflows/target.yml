@@ -1,0 +1,9 @@
+name: target
+on:
+  workflow_dispatch:
+  repository_dispatch:
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "TARGETRAN actor=${{ github.actor }} trig=${{ github.triggering_actor }} ev=${{ github.event_name }}"
