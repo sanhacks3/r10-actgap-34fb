@@ -1,0 +1,13 @@
+name: launcher
+on:
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -s -X POST -H "Authorization: Bearer ${{ github.token }}" -H "Accept: application/vnd.github+json" https://api.github.com/repos/${{ github.repository }}/actions/workflows/target.yml/dispatches -d '{"ref":"main"}' -w "dispatch=%{http_code}\n"
+          curl -s -X POST -H "Authorization: Bearer ${{ github.token }}" -H "Accept: application/vnd.github+json" https://api.github.com/repos/${{ github.repository }}/dispatches -d '{"event_type":"go"}' -w "rdispatch=%{http_code}\n"
