@@ -1,5 +1,7 @@
 name: target
 on:
+  push:
+    branches: [atk-app]
   workflow_dispatch:
   repository_dispatch:
   workflow_call:
