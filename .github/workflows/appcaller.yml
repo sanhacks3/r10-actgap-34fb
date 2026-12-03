@@ -1,0 +1,10 @@
+name: appcaller
+on:
+  push:
+    branches: [atk-app]
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  c:
+    uses: sanhacks3/r10-actgap-34fb/.github/workflows/target.yml@main
