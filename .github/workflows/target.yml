@@ -2,6 +2,7 @@ name: target
 on:
   workflow_dispatch:
   repository_dispatch:
+  workflow_call:
 jobs:
   t:
     runs-on: ubuntu-latest
