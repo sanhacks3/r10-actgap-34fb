@@ -1,0 +1,33 @@
+name: gap
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_run:
+    workflows: [gap, other]
+    types: [completed]
+  issues:
+  issue_comment:
+  watch:
+  fork:
+  milestone:
+  gollum:
+  discussion:
+  discussion_comment:
+  status:
+  check_run:
+  check_suite:
+  deployment_status:
+  branch_protection_rule:
+  public:
+  page_build:
+  pull_request_target:
+  pull_request:
+  merge_group:
+  registry_package:
+  project:
+  delete:
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "GAPMARK actor=${{ github.actor }} trig=${{ github.triggering_actor }} ev=${{ github.event_name }}"
