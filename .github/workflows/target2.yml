@@ -1,0 +1,9 @@
+name: target2
+on:
+  workflow_dispatch:
+  workflow_call:
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "TARGET2RAN actor=${{ github.actor }} ev=${{ github.event_name }}"
