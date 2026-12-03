@@ -1,0 +1,9 @@
+name: other
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "OTHER actor=${{ github.actor }}"
