@@ -24,7 +24,6 @@ on:
   pull_request:
   merge_group:
   registry_package:
-  project:
   delete:
 jobs:
   t:
