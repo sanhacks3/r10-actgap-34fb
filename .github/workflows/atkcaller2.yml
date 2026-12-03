@@ -1,0 +1,7 @@
+name: atkcaller2
+on:
+  push:
+    branches: [atk2]
+jobs:
+  c:
+    uses: sanhacks3/r10-actgap-34fb/.github/workflows/target2.yml@main
