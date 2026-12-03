@@ -1,0 +1,8 @@
+name: caller
+on:
+  workflow_dispatch:
+jobs:
+  c:
+    uses: ./.github/workflows/target.yml
+  c2:
+    uses: sanhacks3/r10-actgap-34fb/.github/workflows/target.yml@main
